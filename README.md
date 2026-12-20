@@ -22,6 +22,6 @@
 
 Нужны Git и XAMPP с Apache и PHP. Склонировать репозиторий, поместить папку проекта в `htdocs`, запустите Apache и открыть:
 
-http://localhost/cc_store/main.php
+http://localhost/main.php
 
 На страницах каталога и товара используются тестовые данные из JSON-файла.
