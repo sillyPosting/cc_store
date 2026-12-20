@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+nav a {
+  margin-right: 12px;
+}
+
+.item {
+  padding: 12px 0;
+  border-bottom: 1px solid;
+}
+
+input,
+button {
+  padding: 6px;
+}
