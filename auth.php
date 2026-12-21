@@ -9,6 +9,5 @@ require __DIR__ . '/includes/header.php';
     <p><label>Пароль<br><input type="password" name="password"></label></p>
     <button type="button">Войти</button>
   </form>
-  <p>Это демонстрационная форма. Авторизация пока не работает.</p>
 </main>
 <?php require __DIR__ . '/includes/footer.php'; ?>

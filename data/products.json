@@ -4,20 +4,20 @@
     "name": "Процессор",
     "category": "Процессоры",
     "price": 18990,
-    "description": "Тестовая запись товара. Характеристики будут добавлены позже."
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
   },
   {
     "id": 2,
     "name": "Видеокарта",
     "category": "Видеокарты",
     "price": 45990,
-    "description": "Тестовая запись товара. Характеристики будут добавлены позже."
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
   },
   {
     "id": 3,
     "name": "Оперативная память",
     "category": "Память",
     "price": 7990,
-    "description": "Тестовая запись товара. Характеристики будут добавлены позже."
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
   }
 ]
