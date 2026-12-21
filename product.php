@@ -1,12 +1,17 @@
 <?php
-$items = json_decode(file_get_contents(__DIR__ . '/data/products.json'), true) ?? [];
+require __DIR__ . '/includes/db.php';
 $id = filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT);
 $product = null;
-foreach ($items as $item) {
-    if ($item['id'] === $id) {
-        $product = $item;
-        break;
-    }
+if ($id !== false && $id !== null) {
+    $statement = db()->prepare(
+        'SELECT products.id, products.name, products.description, products.price,
+                products.stock_quantity, products.image_path, categories.name AS category
+         FROM products
+         JOIN categories ON categories.id = products.category_id
+         WHERE products.id = :id AND products.is_active = 1'
+    );
+    $statement->execute(['id' => $id]);
+    $product = $statement->fetch() ?: null;
 }
 $title = $product['name'] ?? 'Товар не найден';
 require __DIR__ . '/includes/header.php';
